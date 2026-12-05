@@ -2,7 +2,7 @@ name: Keep-Alive
 
 on:
   schedule:
-    - cron: '0 0 * * *' # daily at 00:00 UTC; workflow will only push when 30 days passed since last push
+    - cron: '0 0 1,15 * *' # 每月1日,15日UTC 00:00 写入文件保活
   workflow_dispatch:
 
 permissions:
